@@ -1,6 +1,7 @@
-# Welcome to the DailyTaskAutomation wiki!
-
 ## Setup
+
+_**Download and install VcXsrv.**_
+[X-Server in Windows](https://sourceforge.net/projects/vcxsrv/)
 
 1. WindowTaskScheduler > Create Task
 2. Download launchX.ps1 script | Clone the repo
@@ -10,12 +11,13 @@
 ### General 
 ![General](https://user-images.githubusercontent.com/62361535/149839605-ed8cf761-46d3-4d7a-8716-a22364a5ee2f.PNG)
 ### Trigger
-
+![Trigger](https://user-images.githubusercontent.com/62361535/149839695-d9e64f95-1cb0-4b4c-93f5-9adc352827b9.PNG)
 ### Action
-
+![action](https://user-images.githubusercontent.com/62361535/149839699-074b90c3-35ea-4e08-ab38-2175e829abde.PNG)
 ### Condition
-
+![conditions](https://user-images.githubusercontent.com/62361535/149839702-5442485f-dc10-418e-9d98-22cd4444a972.PNG)
 ### Setting
-
+![setting](https://user-images.githubusercontent.com/62361535/149839704-59394b54-e171-4070-9506-bea5fd2b224c.PNG)
 ### Logging and Test
-
+1. Logging is provided for troubleshooting, modify logPath in the script to desire directory | empty str to disable 
+2. Open Task Manager, Details Tab, vcxsrv.exe should be running
