@@ -18,6 +18,6 @@ _**Download and install VcXsrv.**_
 ![conditions](https://user-images.githubusercontent.com/62361535/149839702-5442485f-dc10-418e-9d98-22cd4444a972.PNG)
 ### Setting
 ![setting](https://user-images.githubusercontent.com/62361535/149839704-59394b54-e171-4070-9506-bea5fd2b224c.PNG)
-### Logging and Test
+# Logging and Test
 1. Logging is provided for troubleshooting, modify logPath in the script to desire directory | empty str to disable 
 2. Open Task Manager, Details Tab, vcxsrv.exe should be running
