@@ -18,6 +18,8 @@ _**Download and install VcXsrv.**_
 ![Trigger](https://user-images.githubusercontent.com/62361535/149839695-d9e64f95-1cb0-4b4c-93f5-9adc352827b9.PNG)
 ### Action
 ![action](https://user-images.githubusercontent.com/62361535/149839699-074b90c3-35ea-4e08-ab38-2175e829abde.PNG)
+
+Program/Script : `powershell.exe -file "C:\Users\YOUR_PATH\launchX.ps1"`
 ### Condition
 ![conditions](https://user-images.githubusercontent.com/62361535/149839702-5442485f-dc10-418e-9d98-22cd4444a972.PNG)
 ### Setting
