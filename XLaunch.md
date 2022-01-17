@@ -20,4 +20,5 @@ _**Download and install VcXsrv.**_
 ![setting](https://user-images.githubusercontent.com/62361535/149839704-59394b54-e171-4070-9506-bea5fd2b224c.PNG)
 # Logging and Test
 1. Logging is provided for troubleshooting, modify logPath in the script to desire directory | empty str to disable 
+![XLauncherLog](https://user-images.githubusercontent.com/62361535/149840654-2ea74828-1dd1-47e6-aaf6-8d750513ae4d.PNG)
 2. Open Task Manager, Details Tab, vcxsrv.exe should be running
