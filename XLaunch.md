@@ -8,7 +8,7 @@
 3. Follow the setup below on each specific tab
 
 ### General 
-
+![General](https://user-images.githubusercontent.com/62361535/149839605-ed8cf761-46d3-4d7a-8716-a22364a5ee2f.PNG)
 ### Trigger
 
 ### Action
